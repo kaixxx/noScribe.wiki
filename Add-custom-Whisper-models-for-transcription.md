@@ -15,3 +15,5 @@ NoScribe comes with two preinstalled whisper models for transcription (precise/f
 The best place to find special models is [huggingface](https://huggingface.co/). Search for "faster-whisper" and your language (or "whisper" only to find models that you can convert). 
 
 I am using this version of whisper V3 turbo as the "precise" model: https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo
+
+**If you found a cool new model, please share it in this discussion: https://github.com/kaixxx/noScribe/discussions/132** (I might add it to the list above).
