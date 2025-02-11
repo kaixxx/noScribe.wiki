@@ -9,7 +9,8 @@ NoScribe comes with two preinstalled whisper models for transcription (precise/f
 - Download all the files from the model (usually: config.json, model.bin, preprocessor_config.json, tokenizer.json, vocabulary.json) into the folder you created. The new model should show up automatically in the noScribe UI. 
 
 ## List of models: 
-- The official faster-whisper repository (15 models): https://huggingface.co/Systran Here, you will find the original whsiper v2 model that was the standard up until noScribe version 0.5. The English-only models (suffix `.en`) are also interesting because they can give a significant speed bump.
+- The **official faster-whisper repository** (15 models): https://huggingface.co/Systran Here, you will find the original whsiper v2 model that was the standard up until noScribe version 0.5. The English-only models (suffix `.en`) are also interesting because they can give a significant speed bump.
+- **French fine-tuned version of whisper V3**: https://huggingface.co/bofenghuang/whisper-large-v3-french/tree/main/ctranslate2 (if the downloaded files have a `ctranslate2_` prefix, make sure to remove this, e.g., rename `ctranslate2_vocabulary.json` to `vocabulary.json`). You can also try the faster destilled version (untested): https://huggingface.co/brandenkmurray/faster-whisper-large-v3-french-distil-dec16
 - **German fine-tuned version of whisper V3** (my experience: only minor improvements in transcription quality, but less precision in pause-detection and the identification of overlapping speech): https://huggingface.co/aseifert/faster-whisper-large-v3-turbo-german/tree/main You will also need the file `tokenizer.json` from the original whisper V3 repository: https://huggingface.co/Systran/faster-whisper-large-v3/tree/main
 
 The best place to find special models is [huggingface](https://huggingface.co/). Search for "faster-whisper" and your language (or "whisper" only to find models that you can convert). 
