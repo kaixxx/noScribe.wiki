@@ -1,6 +1,6 @@
 NoScribe comes with two preinstalled whisper models for transcription (precise/fast), both based on whisper V3 turbo. If you prefer to use the older whisper V2 model, or want to install a fine-tuned model specialized on a particular language, you can do that now (new in v0.6). 
 
-- Custom models are installed in the user config directory. In noScribe, click on 'Model > Add AI model...' to open this folder.
+- Custom models are installed in the user config directory. In noScribe, click on 'Model > Add AI model...' to open this folder, or navigate there manually:
   - Windows: `C:\Users\<username>\AppData\Local\noScribe\noScribe\whisper_models\` (Note that "AppData" is hidden in the Explorer by default. See here how to access it: https://www.howtogeek.com/885078/cant-find-appdata-folder-on-windows-11-how-to-get-it-back/)
   - Mac: `~/Library/Application Support/noscribe/whisper_models/` 
 - Create a subfolder for each model. The name of the subfolder will show up as the name of the model in the noScribe user interface.
